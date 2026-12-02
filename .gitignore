@@ -1,0 +1,6 @@
+.env
+.venv/
+debug/
+run.log
+power_log.csv
+__pycache__/
